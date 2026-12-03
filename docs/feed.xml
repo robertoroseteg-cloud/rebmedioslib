@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Un proyecto colectivo, un compromiso personal</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/un-proyecto-colectivo-un-compromiso-personal/</description>
+      <link>https://rebelion.org/un-proyecto-colectivo-un-compromiso-personal/</link>
+      <guid isPermaLink="false">40c5d3052def5f37</guid>
+      <pubDate>Thu, 03 Dec 2026 15:01:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/40c5d3052def5f37.mp3" length="4683888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«Es imposible no opinar cuando uno escribe… lo que no hay que ser es mentirosos»</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</description>
       <link>https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">d22852fbaa9f2abf</guid>
       <pubDate>Wed, 26 Aug 2026 13:12:37 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/d22852fbaa9f2abf.mp3" length="6172848" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cómo Trump intentó sobornar al jefe de la Guardia Revolucionaria Islámica Iraní</title>
-      <description>Mentiras y medios – Rebelion — https://rebelion.org/como-trump-intento-sobornar-al-jefe-de-la-guardia-revolucionaria-islamica/</description>
-      <link>https://rebelion.org/como-trump-intento-sobornar-al-jefe-de-la-guardia-revolucionaria-islamica/</link>
-      <guid isPermaLink="false">983a60506a1ea4ae</guid>
-      <pubDate>Tue, 25 Aug 2026 13:06:37 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/983a60506a1ea4ae.mp3" length="2256336" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
