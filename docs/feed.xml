@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Bloqueo y bombardeo mediático contra Cuba</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</description>
+      <link>https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</link>
+      <guid isPermaLink="false">84c29320fff0d7b9</guid>
+      <pubDate>Sat, 05 Dec 2026 20:20:52 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/84c29320fff0d7b9.mp3" length="1411488" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Un proyecto colectivo, un compromiso personal</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/un-proyecto-colectivo-un-compromiso-personal/</description>
       <link>https://rebelion.org/un-proyecto-colectivo-un-compromiso-personal/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">d49104d643040b5c</guid>
       <pubDate>Fri, 28 Aug 2026 22:14:00 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/d49104d643040b5c.mp3" length="2208384" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>De cómo los medios de comunicación venden el genocidio palestino</title>
-      <description>Mentiras y medios – Rebelion — https://rebelion.org/de-como-los-medios-de-comunicacion-venden-el-genocidio-palestino/</description>
-      <link>https://rebelion.org/de-como-los-medios-de-comunicacion-venden-el-genocidio-palestino/</link>
-      <guid isPermaLink="false">d22852fbaa9f2abf</guid>
-      <pubDate>Wed, 26 Aug 2026 13:12:37 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/d22852fbaa9f2abf.mp3" length="6172848" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
