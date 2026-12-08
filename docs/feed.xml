@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Desde Colombia: veinte años con Rebelión</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/desde-colombia-veinte-anos-con-rebelion/</description>
+      <link>https://rebelion.org/desde-colombia-veinte-anos-con-rebelion/</link>
+      <guid isPermaLink="false">786f1db7a9fd075b</guid>
+      <pubDate>Tue, 08 Dec 2026 01:53:01 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/786f1db7a9fd075b.mp3" length="4923648" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Bloqueo y bombardeo mediático contra Cuba</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</description>
       <link>https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">9d1ccec940810338</guid>
       <pubDate>Mon, 26 Oct 2026 18:38:51 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/9d1ccec940810338.mp3" length="2253024" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La Administración Trump apoyará el «periodismo independiente» en Europa con un enfoque antiinmigración</title>
-      <description>Mentiras y medios – Rebelion — https://rebelion.org/la-administracion-trump-apoyara-el-periodismo-independiente-en-europa-con-un-enfoque-antiinmigracion/</description>
-      <link>https://rebelion.org/la-administracion-trump-apoyara-el-periodismo-independiente-en-europa-con-un-enfoque-antiinmigracion/</link>
-      <guid isPermaLink="false">d49104d643040b5c</guid>
-      <pubDate>Fri, 28 Aug 2026 22:14:00 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/d49104d643040b5c.mp3" length="2208384" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
