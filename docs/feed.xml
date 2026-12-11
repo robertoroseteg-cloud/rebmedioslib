@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Abrazando al pueblo</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/abrazando-al-pueblo/</description>
+      <link>https://rebelion.org/abrazando-al-pueblo/</link>
+      <guid isPermaLink="false">e3319297673bcfef</guid>
+      <pubDate>Fri, 11 Dec 2026 05:46:42 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/e3319297673bcfef.mp3" length="1785600" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Desde Colombia: veinte años con Rebelión</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/desde-colombia-veinte-anos-con-rebelion/</description>
       <link>https://rebelion.org/desde-colombia-veinte-anos-con-rebelion/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">0294b58c3b3634f6</guid>
       <pubDate>Tue, 27 Oct 2026 17:58:13 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/0294b58c3b3634f6.mp3" length="5124096" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Matar, silenciar o vetar el periodismo como parte del genocidio israelí</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/matar-silenciar-o-vetar-el-periodismo-como-parte-del-genocidio-israeli/</description>
-      <link>https://rebelion.org/matar-silenciar-o-vetar-el-periodismo-como-parte-del-genocidio-israeli/</link>
-      <guid isPermaLink="false">9d1ccec940810338</guid>
-      <pubDate>Mon, 26 Oct 2026 18:38:51 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/9d1ccec940810338.mp3" length="2253024" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
