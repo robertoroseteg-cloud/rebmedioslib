@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La verdad bajo los escombros: el cuarto frente de la guerra israelí</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/la-verdad-bajo-los-escombros-el-cuarto-frente-de-la-guerra-israeli/</description>
+      <link>https://rebelion.org/la-verdad-bajo-los-escombros-el-cuarto-frente-de-la-guerra-israeli/</link>
+      <guid isPermaLink="false">2455ed1480988c01</guid>
+      <pubDate>Sun, 13 Dec 2026 04:20:54 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/2455ed1480988c01.mp3" length="12356352" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Abrazando al pueblo</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/abrazando-al-pueblo/</description>
       <link>https://rebelion.org/abrazando-al-pueblo/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">54932e1382801a7a</guid>
       <pubDate>Sat, 31 Oct 2026 17:14:16 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/54932e1382801a7a.mp3" length="2424096" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Interpretación y contexto como resistencia: la voz de Rebelión como amplificador en la lucha de ideas</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/interpretacion-y-contexto-como-resistencia-la-voz-de-rebelion-como-amplificador-en-la-lucha-de-ideas/</description>
-      <link>https://rebelion.org/interpretacion-y-contexto-como-resistencia-la-voz-de-rebelion-como-amplificador-en-la-lucha-de-ideas/</link>
-      <guid isPermaLink="false">0294b58c3b3634f6</guid>
-      <pubDate>Tue, 27 Oct 2026 17:58:13 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/0294b58c3b3634f6.mp3" length="5124096" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
