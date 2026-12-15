@@ -1,5 +1,23 @@
 [
   {
+    "id": "e7e0bced0dec33ef",
+    "titulo": "Vanguardia y resistencia",
+    "fuente": "Rebelión · Mentiras y medios",
+    "enlace": "https://rebelion.org/vanguardia-y-resistencia/",
+    "archivo": "e7e0bced0dec33ef.mp3",
+    "bytes": 3156768,
+    "timestamp": 1797328960
+  },
+  {
+    "id": "9026f12cc2bd222f",
+    "titulo": "Una empresa mediática en toda África",
+    "fuente": "Rebelión · Mentiras y medios",
+    "enlace": "https://rebelion.org/una-empresa-mediatica-en-toda-africa/",
+    "archivo": "9026f12cc2bd222f.mp3",
+    "bytes": 7585488,
+    "timestamp": 1797328879
+  },
+  {
     "id": "2455ed1480988c01",
     "titulo": "La verdad bajo los escombros: el cuarto frente de la guerra israelí",
     "fuente": "Rebelión · Mentiras y medios",
@@ -160,23 +178,5 @@
     "archivo": "8491d430bf6680bb.mp3",
     "bytes": 1291392,
     "timestamp": 1793908408
-  },
-  {
-    "id": "05cf529210f181ef",
-    "titulo": "Rebelión punto org",
-    "fuente": "Rebelión · Mentiras y medios",
-    "enlace": "https://rebelion.org/rebelion-punto-org/",
-    "archivo": "05cf529210f181ef.mp3",
-    "bytes": 2722032,
-    "timestamp": 1793908393
-  },
-  {
-    "id": "54932e1382801a7a",
-    "titulo": "Rebelión , un oasis en el desierto informativo",
-    "fuente": "Rebelión · Mentiras y medios",
-    "enlace": "https://rebelion.org/rebelion-un-oasis-en-el-desierto-informativo/",
-    "archivo": "54932e1382801a7a.mp3",
-    "bytes": 2424096,
-    "timestamp": 1793466856
   }
 ]

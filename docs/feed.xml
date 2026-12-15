@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Vanguardia y resistencia</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/vanguardia-y-resistencia/</description>
+      <link>https://rebelion.org/vanguardia-y-resistencia/</link>
+      <guid isPermaLink="false">e7e0bced0dec33ef</guid>
+      <pubDate>Tue, 15 Dec 2026 10:02:40 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/e7e0bced0dec33ef.mp3" length="3156768" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Una empresa mediática en toda África</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/una-empresa-mediatica-en-toda-africa/</description>
+      <link>https://rebelion.org/una-empresa-mediatica-en-toda-africa/</link>
+      <guid isPermaLink="false">9026f12cc2bd222f</guid>
+      <pubDate>Tue, 15 Dec 2026 10:01:19 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/9026f12cc2bd222f.mp3" length="7585488" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La verdad bajo los escombros: el cuarto frente de la guerra israelí</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/la-verdad-bajo-los-escombros-el-cuarto-frente-de-la-guerra-israeli/</description>
       <link>https://rebelion.org/la-verdad-bajo-los-escombros-el-cuarto-frente-de-la-guerra-israeli/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">8491d430bf6680bb</guid>
       <pubDate>Thu, 05 Nov 2026 19:53:28 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/8491d430bf6680bb.mp3" length="1291392" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Rebelión punto org</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/rebelion-punto-org/</description>
-      <link>https://rebelion.org/rebelion-punto-org/</link>
-      <guid isPermaLink="false">05cf529210f181ef</guid>
-      <pubDate>Thu, 05 Nov 2026 19:53:13 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/05cf529210f181ef.mp3" length="2722032" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Rebelión , un oasis en el desierto informativo</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/rebelion-un-oasis-en-el-desierto-informativo/</description>
-      <link>https://rebelion.org/rebelion-un-oasis-en-el-desierto-informativo/</link>
-      <guid isPermaLink="false">54932e1382801a7a</guid>
-      <pubDate>Sat, 31 Oct 2026 17:14:16 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/54932e1382801a7a.mp3" length="2424096" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
