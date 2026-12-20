@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Misión secreta «Legoland»: la guerra híbrida de Europa contra Rusia</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/903678-2/</description>
+      <link>https://rebelion.org/903678-2/</link>
+      <guid isPermaLink="false">ea6fd8215eb673ff</guid>
+      <pubDate>Sun, 20 Dec 2026 17:12:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/ea6fd8215eb673ff.mp3" length="1335888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El partido fascista español Vox, financiado por la oposición iraní</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/el-partido-fascista-espanol-vox-financiado-por-la-oposicion-irani/</description>
       <link>https://rebelion.org/el-partido-fascista-espanol-vox-financiado-por-la-oposicion-irani/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">75bdacc96b7a3210</guid>
       <pubDate>Mon, 16 Nov 2026 21:57:57 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/75bdacc96b7a3210.mp3" length="4771584" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La importancia de rebelion.org</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/la-importancia-de-rebelion-org/</description>
-      <link>https://rebelion.org/la-importancia-de-rebelion-org/</link>
-      <guid isPermaLink="false">ce866b57fe51302f</guid>
-      <pubDate>Thu, 12 Nov 2026 19:51:20 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/ce866b57fe51302f.mp3" length="3711312" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
