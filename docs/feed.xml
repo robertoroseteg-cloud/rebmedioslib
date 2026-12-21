@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Interculturalidad espontánea</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/interculturalidad-espontanea/</description>
+      <link>https://rebelion.org/interculturalidad-espontanea/</link>
+      <guid isPermaLink="false">0b0aafb6a1f2c425</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/0b0aafb6a1f2c425.mp3" length="4940208" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Misión secreta «Legoland»: la guerra híbrida de Europa contra Rusia</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/903678-2/</description>
       <link>https://rebelion.org/903678-2/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">c8e0221991d14b6a</guid>
       <pubDate>Wed, 18 Nov 2026 20:27:01 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/c8e0221991d14b6a.mp3" length="4990320" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Un pilar de la batalla de ideas de los pueblos Una trayectoria que alimenta la esperanza</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/un-pilar-de-la-batalla-de-ideas-de-los-pueblosuna-trayectoria-que-alimenta-la-esperanza/</description>
-      <link>https://rebelion.org/un-pilar-de-la-batalla-de-ideas-de-los-pueblosuna-trayectoria-que-alimenta-la-esperanza/</link>
-      <guid isPermaLink="false">75bdacc96b7a3210</guid>
-      <pubDate>Mon, 16 Nov 2026 21:57:57 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/75bdacc96b7a3210.mp3" length="4771584" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
