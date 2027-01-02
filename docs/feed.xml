@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Tel Aviv prueba su propio veneno</title>
+      <description>Rebelión · Mentiras y medios — https://rebelion.org/tel-aviv-prueba-su-propio-veneno/</description>
+      <link>https://rebelion.org/tel-aviv-prueba-su-propio-veneno/</link>
+      <guid isPermaLink="false">498243237e2d73c5</guid>
+      <pubDate>Sat, 02 Jan 2027 18:17:16 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/498243237e2d73c5.mp3" length="5952384" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Israel asumirá puesto en Unicef pese a genocidio en Gaza y graves violaciones contra la infancia</title>
       <description>Rebelión · Mentiras y medios — https://rebelion.org/israel-asumira-puesto-en-unicef-pese-a-genocidio-en-gaza-y-graves-violaciones-contra-la-infancia/</description>
       <link>https://rebelion.org/israel-asumira-puesto-en-unicef-pese-a-genocidio-en-gaza-y-graves-violaciones-contra-la-infancia/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">40c5d3052def5f37</guid>
       <pubDate>Thu, 03 Dec 2026 15:01:50 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/40c5d3052def5f37.mp3" length="4683888" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«Es imposible no opinar cuando uno escribe… lo que no hay que ser es mentirosos»</title>
-      <description>Rebelión · Mentiras y medios — https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</description>
-      <link>https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</link>
-      <guid isPermaLink="false">7542d979ce8209be</guid>
-      <pubDate>Wed, 02 Dec 2026 10:44:08 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebmedioslib/episodios/7542d979ce8209be.mp3" length="4271184" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
